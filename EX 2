@@ -303,7 +303,6 @@ loading="lazy">
 </div>
 <!-- Progress -->
 <div class="progress-section"></div>
-
 <section>
 
 <h2>Current Fashion Trend</h2>
@@ -318,7 +317,6 @@ loading="lazy">
 
 <!-- Form -->
 <div class="form-section"></div>
-
 <section>
 
 <h2>Subscribe to Fashion Trendz</h2>
@@ -342,16 +340,20 @@ loading="lazy">
 <input type="password">
 
 <label>Phone Number</label>
-
-<input type="tel">
+<input
+type="tel"
+placeholder="Enter 10-digit phone number"
+pattern="[0-9]{10}"
+maxlength="10"
+minlength="10"
+oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+required>
 
 <label>Date of Birth</label>
 
 <input type="date">
 
-<label>Gender</label>
-
-<br>
+<label>Gender</label><br>
 
 <input type="radio" name="gender"> Male
 
@@ -359,9 +361,7 @@ loading="lazy">
 
 <br><br>
 
-<label>Favourite Fashion Style</label>
-
-<br>
+<label>Favourite Fashion Style</label><br>
 
 <input type="checkbox"> Casual
 
@@ -389,8 +389,6 @@ loading="lazy">
 
 <textarea rows="5"></textarea>
 
-<br><br>
-
 <input type="submit" value="Subscribe">
 
 <input type="reset" value="Reset">
@@ -402,12 +400,12 @@ loading="lazy">
 </section>
 
 <!-- Footer -->
+<div class="footer-section"></div>
 <footer>
 
 <p>&copy; 2026 Fashion Trendz. All Rights Reserved.</p>
 
 </footer>
-
 </div>
 
 </body>
